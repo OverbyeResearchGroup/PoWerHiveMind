@@ -145,4 +145,4 @@ It overwrites these files:
 | `dist/powerworld-hivemind-<folder>.md` | One file for each of those four folders |
 | `dist/powerworld-hivemind-skill.zip` | `skills/powerworld/SKILL.md`, `AGENTS.md`, `index.md` and the same pages, under `powerworld/` |
 
-The build does not include `PowerWorld-Help/`, `commands/` or `skills/knowledge-base-page/`.
+The build does not include `commands/` or `skills/knowledge-base-page/`.
